@@ -6,3 +6,10 @@ DerivedData/
 
 # pi agent session state — tool scratch, not part of the daemon
 .pi-glla/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/
+*.gate.lock*
